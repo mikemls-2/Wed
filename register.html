@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registrar Grupo — GruposTop</title>
+  <link rel="icon" href="favicon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header">
+  <div class="container nav">
+    <div class="brand">
+      <div class="logo"></div>
+      <div>GruposTop</div>
+    </div>
+    <div style="display:flex;gap:8px">
+      <a class="btn alt small" href="index.html">Inicio</a>
+      <a class="btn small" href="panel.html">Panel</a>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <h1>Registrar tu grupo</h1>
+  <p class="note">Completa el formulario. Tu grupo quedará <b>pendiente</b> hasta que el administrador lo apruebe.</p>
+  <form id="formGroup" class="form card">
+    <div class="row2">
+      <div>
+        <label>Nombre del grupo</label>
+        <input class="input" name="name" required placeholder="Ej: Músicos LATAM">
+      </div>
+      <div>
+        <label>Plataforma</label>
+        <select name="platform" required>
+          <option value="Telegram">Telegram</option>
+          <option value="WhatsApp">WhatsApp</option>
+          <option value="Discord">Discord</option>
+        </select>
+      </div>
+    </div>
+    <div class="row2">
+      <div>
+        <label>Categoría</label>
+        <select name="category" id="categorySelect" required></select>
+      </div>
+      <div>
+        <label>Idioma</label>
+        <input class="input" name="lang" placeholder="Ej: Español">
+      </div>
+    </div>
+    <div>
+      <label>Enlace de invitación</label>
+      <input class="input" type="url" name="invite" required placeholder="https://t.me/tu_grupo">
+    </div>
+    <div>
+      <label>Descripción</label>
+      <textarea name="description" rows="4" maxlength="280" placeholder="Breve descripción (máx. 280 caracteres)"></textarea>
+    </div>
+    <div class="row2">
+      <div>
+        <label>Contacto (opcional)</label>
+        <input class="input" name="contact" placeholder="@tuusuario o email">
+      </div>
+      <div>
+        <label>¿Solicitar Destacado?</label>
+        <select name="featuredRequest">
+          <option value="no">No</option>
+          <option value="si">Sí (me interesa pagar)</option>
+        </select>
+      </div>
+    </div>
+    <label style="display:flex;gap:8px;align-items:center">
+      <input type="checkbox" required> Confirmo que el enlace es válido y cumple las reglas de la plataforma.
+    </label>
+    <button class="btn" type="submit">Enviar</button>
+  </form>
+  <div id="success" class="card" style="margin-top:12px;display:none">
+    ✅ ¡Enviado! Tu grupo está en revisión. <a href="index.html">Volver al inicio</a>
+  </div>
+</main>
+
+<footer class="container footer">
+  © <span id="year"></span> GruposTop
+</footer>
+
+<script src="app.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

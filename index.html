@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GruposTop — Directorio de Grupos</title>
+  <meta name="description" content="Directorio de grupos de Telegram, WhatsApp y Discord. Registra tu grupo y consigue miembros.">
+  <link rel="icon" href="favicon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header">
+  <div class="container nav">
+    <div class="brand">
+      <div class="logo"></div>
+      <div>GruposTop</div>
+    </div>
+    <div style="display:flex;gap:8px">
+      <a class="btn alt small" href="register.html">Registrar Grupo</a>
+      <a class="btn small" href="panel.html">Panel</a>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <div>
+      <h1>Encuentra y promociona <span class="badge">grupos reales</span></h1>
+      <p>Telegram, WhatsApp y Discord — ordenados por categorías. Publica tu grupo gratis y solicita aparecer como destacado.</p>
+      <div class="searchbar" style="margin:12px 0 8px">
+        <input id="q" type="search" placeholder="Buscar por nombre, categoría o plataforma (Ej: música, trading, Telegram)">
+        <button class="btn" id="btnBuscar">Buscar</button>
+      </div>
+      <div class="note">Sugerencia: usa <span class="kbd">/</span> para enfocar el buscador.</div>
+    </div>
+    <div class="card">
+      <div class="section-title">
+        <strong>⚡ Grupos Destacados</strong>
+        <a href="#" id="verTodosDest" class="btn ghost small">Ver todos</a>
+      </div>
+      <div id="featured" class="grid"></div>
+      <div id="featuredEmpty" class="list-empty" style="display:none">Aún no hay destacados.</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-title">
+      <strong>🗂️ Explorar por categoría</strong>
+      <a href="#" id="limpiarFiltros" class="btn ghost small">Limpiar filtros</a>
+    </div>
+    <div id="catChips" class="chips"></div>
+  </section>
+
+  <section style="margin-top:14px">
+    <div class="section-title">
+      <strong>🧭 Resultados</strong>
+      <div class="note"><span id="resultsCount">0</span> grupos encontrados</div>
+    </div>
+    <div id="results" class="grid"></div>
+    <div id="resultsEmpty" class="list-empty" style="display:none">No hay resultados para esta búsqueda.</div>
+  </section>
+
+  <section class="card" style="margin-top:18px">
+    <strong>Publicidad</strong>
+    <div class="note">Coloca aquí tu script de AdSense o banner de sponsor.</div>
+    <!-- Ejemplo de placeholder de anuncio -->
+    <div style="margin-top:8px;border:1px dashed #2a3a5f;border-radius:12px;height:120px;display:flex;align-items:center;justify-content:center">Espacio de anuncio 970x120</div>
+  </section>
+</main>
+
+<footer class="container footer">
+  © <span id="year"></span> GruposTop — Hecho para crecer con tu comunidad. · <a href="about.html">Acerca de</a>
+</footer>
+
+<script src="app.js"></script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  window.addEventListener('keydown', (e)=>{ if(e.key === '/' && document.activeElement.tagName !== 'INPUT'){ e.preventDefault(); document.getElementById('q').focus(); }});
+</script>
+</body>
+</html>

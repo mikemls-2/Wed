@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Acerca de — GruposTop</title>
+  <link rel="icon" href="favicon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header">
+  <div class="container nav">
+    <div class="brand">
+      <div class="logo"></div>
+      <div>GruposTop</div>
+    </div>
+    <div style="display:flex;gap:8px">
+      <a class="btn alt small" href="index.html">Inicio</a>
+      <a class="btn small" href="register.html">Registrar</a>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <h1>Acerca de</h1>
+  <div class="card">
+    <p>GruposTop es un directorio de grupos de Telegram, WhatsApp y Discord. Nuestro objetivo es ayudarte a conseguir miembros y descubrir comunidades reales.</p>
+    <p class="note">Tip: monetiza con Google AdSense, espacios patrocinados y destacando grupos por una tarifa semanal.</p>
+  </div>
+</main>
+
+<footer class="container footer">
+  © <span id="year"></span> GruposTop
+</footer>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
